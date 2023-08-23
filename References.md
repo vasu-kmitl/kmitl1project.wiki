@@ -1,1 +1,3 @@
-* https://docs.micropython.org/en/latest/esp32/quickref.html
+- https://docs.micropython.org/en/latest/esp32/quickref.html
+- https://mpython.readthedocs.io/en/master/library/mPython/umqtt.simple.html
+- https://pypi.org/project/ujson/
