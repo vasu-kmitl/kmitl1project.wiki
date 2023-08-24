@@ -9,6 +9,7 @@
 - Sleep Mode
 ***
 **Wishlist**
+- Buffering data when no network 
 - OTA
 - WiFi Config
 ***
