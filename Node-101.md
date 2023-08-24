@@ -1,10 +1,9 @@
 **Bugs**
 - 
 ***
-**In-progress**
+**In-progress / Wishlist**
+- Error codes
 - Valve control
-***
-**Wishlist**
 - Sleep Mode
 ***
 **Done**
