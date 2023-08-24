@@ -1,23 +1,28 @@
-**Bugs**
-- lose connection at approx. every 15 min.
-- Seem publishing on Shadow gave some errors and inconsistency
-***
-**In-progress**
-- Error codes
-***
-**Waiting list**
+# Rev. 1a
+25 Aug 2023
+
+## Issues
+- รับข้อมูลได้เสถียรขึ้น แต่ต้องคอยเช็ค
+
+## In-progress
+- Mode selection / คุม relay (กำลังจะเริ่ม)
+
+## Waiting list
 - Valve control
+- การดึง/ใช้ข้อมูลจาก subscribed topics
 - avg value
+- ปรับปรุง Error codes ให้สมบูรณ์ขึ้น
 - connecting status
 - Sleep Mode
-***
-**Wishlist**
+
+## Wishlist
 - Buffering data when no network 
 - OTA
 - WiFi Config
-***
-**Done**
+## Done
+- Error codes เลื้องต้น
+- รับ subscribed topics ได้
 - Use Timer Interrupt
-***
-**References**
+
+## References
 - 
