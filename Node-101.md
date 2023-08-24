@@ -1,9 +1,11 @@
 **Bugs**
-- 
+- lose connection at approx. every 15 min.
 ***
 **In-progress**
 - Error codes
 - Valve control
+- avg value
+- connecting status
 - Sleep Mode
 ***
 **Wishlist**
