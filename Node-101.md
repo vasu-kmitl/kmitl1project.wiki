@@ -14,7 +14,6 @@
 - ปรับปรุง Error codes ให้สมบูรณ์ขึ้น
 - connecting status
 - Sleep Mode
--
 
 ## Wishlist
 - Buffering data when no network 
