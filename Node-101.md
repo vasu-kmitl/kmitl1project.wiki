@@ -14,11 +14,14 @@
 - ปรับปรุง Error codes ให้สมบูรณ์ขึ้น
 - connecting status
 - Sleep Mode
+-
 
 ## Wishlist
 - Buffering data when no network 
+- ยิงข้อมูลขึ้น database / Google Sheets
 - OTA
 - WiFi Config
+
 ## Done
 - เพิ่ม/publish  Error Counter เพื่อโชว์ใน Dashboard
 - Error codes เลื้องต้น
