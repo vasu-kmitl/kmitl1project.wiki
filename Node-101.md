@@ -20,6 +20,7 @@
 - OTA
 - WiFi Config
 ## Done
+- เพิ่ม/publish  Error Counter เพื่อโชว์ใน Dashboard
 - Error codes เลื้องต้น
 - รับ subscribed topics ได้
 - Use Timer Interrupt
