@@ -6,5 +6,9 @@
 Soil Moisture & Temperature Sensor OUTPUT RS485
 - https://www.tesrshop.com/article/6/soil-moisture-temperature-sensor-output-rs485-with-raspberry-pi-pico
 
+SenseCAP S700 V2 7-in-1 Compact Weather Sensor
+- https://files.seeedstudio.com/products/SenseCAP/SenseCAP_ONE/SenseCAP_ONE_V2_Compact_Weather_Station_User_Guide.pdf
+- 
+
 MQTT Best Practices
 * https://help.servitly.com/hc/en-us/articles/4414127865745-MQTT-best-practices
